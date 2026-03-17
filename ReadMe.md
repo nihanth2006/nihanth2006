@@ -1,5 +1,94 @@
-# 💫 About Me:
-🚀 About Me<br><br>I am a passionate BTech student specializing in AI and Autonomous Systems, with a strong interest in building real-world applications and solving complex problems.<br><br>💡 I enjoy working on:<br><br>* Artificial Intelligence & Machine Learning<br>* Full Stack Development<br>* Cloud Computing (AWS, Oracle Cloud)<br><br>🛠️ Currently, I am:<br><br>* Developing an E-commerce platform for handmade products<br>* Practicing Data Structures & Algorithms in Java and C++<br>* Exploring AI-agent based systems and autonomous technologies<br><br>🎯 My goal is to become a skilled Software Engineer and contribute to innovative, real-world impactful projects.<br><br>📫 Open to internships, collaborations, and learning opportunities!<br>
+# 💫 𝘼𝙗𝙤𝙪𝙩 𝙈𝙚
+
+---
+
+### 🚀 𝙋𝙧𝙤𝙛𝙞𝙡𝙚
+
+I am a highly motivated **BTech (CSE)** student specializing in **Artificial Intelligence & Autonomous Systems**, passionate about building scalable backend systems and solving real-world problems.
+
+---
+
+### 💻 𝙒𝙝𝙖𝙩 𝙄 𝘿𝙤
+
+I focus on developing **high-performance applications** using:
+
+* ⚙️ Java & Spring Boot
+* ☁️ Cloud Technologies (AWS, Oracle Cloud)
+* 🧠 AI-powered solutions
+
+---
+
+### 💡 𝘼𝙧𝙚𝙖𝙨 𝙤𝙛 𝙄𝙣𝙩𝙚𝙧𝙚𝙨𝙩
+
+✨ Artificial Intelligence & Machine Learning
+✨ Backend Development (Microservices)
+✨ Full Stack Development (React.js)
+✨ System Design & Distributed Systems
+
+---
+
+### 🛠️ 𝘾𝙪𝙧𝙧𝙚𝙣𝙩𝙡𝙮 𝙒𝙤𝙧𝙠𝙞𝙣𝙜 𝙊𝙣
+
+✔️ Full-stack E-commerce platform with real-time features
+✔️ DSA practice in Java & C++
+✔️ AI assistants & intelligent systems
+✔️ Autonomous & AI-agent technologies
+
+---
+
+### 🚀 𝙆𝙚𝙮 𝙋𝙧𝙤𝙟𝙚𝙘𝙩𝙨
+
+🔹 **NIHU AI** – Offline AI assistant using Local LLMs
+🔹 **Salvii AI** – AI-powered web assistant
+🔹 **Autonomous EV System** – Smart delivery optimization system
+🔹 **E-commerce Platform** – Full-stack scalable marketplace
+
+---
+
+### 📜 𝘾𝙚𝙧𝙩𝙞𝙛𝙞𝙘𝙖𝙩𝙞𝙤𝙣𝙨
+
+🏅 AWS Cloud Practitioner
+🏅 Oracle Cloud Foundations
+🏅 Salesforce AI Associate
+🏅 Cisco Internship
+🏅 Accenture Project Management
+
+---
+
+### ⚡ 𝙏𝙚𝙘𝙝 𝙎𝙩𝙖𝙘𝙠
+
+**Languages:** Java • C++ • C • JavaScript
+**Backend:** Spring Boot • REST APIs • Microservices
+**Frontend:** React • HTML • CSS • Tailwind
+**Database:** MySQL • MongoDB • PostgreSQL
+**Tools:** AWS • Docker • Git • CI/CD • Linux
+
+---
+
+### 🎯 𝘾𝙖𝙧𝙚𝙚𝙧 𝙂𝙤𝙖𝙡
+
+To become a **Software Engineer & AI Engineer** building scalable, intelligent, and impactful systems.
+
+---
+
+### 🔥 𝙒𝙝𝙖𝙩 𝙎𝙚𝙩𝙨 𝙈𝙚 𝘼𝙥𝙖𝙧𝙩
+
+✔️ Strong problem-solving mindset
+✔️ Real-world project experience
+✔️ AI + Full-stack integration skills
+✔️ Continuous learning attitude
+
+---
+
+### 📫 𝙊𝙥𝙚𝙣 𝙏𝙤
+
+💼 Internships • 🤝 Collaborations • 🌍 Open Source
+
+---
+
+### ⚡ 𝙁𝙪𝙣 𝙁𝙖𝙘𝙩
+
+I love turning complex problems into simple, efficient solutions 🚀
 
 
 ## 🌐 Socials:
